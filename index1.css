@@ -1,0 +1,344 @@
+*{
+    margin:0;
+    padding: 0;
+}
+body{
+    height: auto;
+    width: auto;
+    font-family: comic sans ms;
+    display: flex;
+    flex-direction: column;
+}
+.navigation{
+    height: 75px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    position: fixed;
+    z-index: 999;
+    background-color: rgba(0, 0, 0, 0.268);
+    backdrop-filter: blur(10px);
+    border-bottom-left-radius: 25PX;
+    border-bottom-right-radius: 25PX;
+}
+
+.navigation .nav-icons h2{
+    margin-left: 50px;
+    color: white;
+}
+
+.navigation .nav-items{
+    width: 70%;
+    height: 75px;
+    justify-content: end;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+.navigation .nav-icons{
+    width: 30%;
+    height: 75px;
+    display: flex;
+    align-items: center;
+}
+.navigation .nav-items ul li {
+    margin: 0;
+    display: inline-block;
+    position: relative;
+    
+}
+.navigation .nav-items ul li a{
+    margin-right: 50px;
+    display: inline-block;
+    position: relative;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    
+}
+.navigation .nav-items ul li a:hover{
+    color: rgb(34, 34, 34);
+    text-shadow: 0px 0px 10px orangered,
+                0px 0px 10px orangered,
+                0px 0px 10px orangered,
+                0px 0px 10px orangered;
+}
+.contents{
+    display: flex;
+    width: auto;
+    height: 600px;
+    background-image: url(/Portfolio/images/bggg4.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.content{
+    height: 600px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    backdrop-filter: blur(50px);
+    background-color: #140021;
+    
+}
+#name{
+    background-color: #4f0088;
+    color: #a0a0a0;
+    width: 205px;
+    height: 30px;
+    border: none;
+    border-radius: 10px;
+    text-decoration: solid;
+    font-size: larger;
+    margin-top: 200px;
+    margin-left: 200px;
+    margin-bottom: 20px;
+}
+.cv-buttons{
+    padding-left: 200px;
+    display: flex;
+}
+#cv{
+    width: 100px;
+    height: 50px;
+    border: none;
+    background-color: #000000;
+    color: #ffffff;
+    border-radius : 25px;
+    margin-right: 50px;
+    margin-top: 20px;
+}
+#cv:hover{
+    background-color: #8200d8;
+    color: rgb(0, 0, 0);
+}
+.content .cvbuttons{
+    display: flex;
+    width: 100%;
+    height: 100px;
+
+    
+}
+.social-media{
+    display: flex;
+    padding-left: 200px;
+}
+.social{
+    height: 60px;
+    width: 60px;
+    background-color: brown;
+    margin-right: 50px;
+    margin-top: 20px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 2px 10px black;
+    
+}
+.social img{
+    height: 40px;
+    width: 40px;
+}
+
+.projects{
+    height: 500px;
+    width: 100%;
+    background-color: #140021;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.projects .projectcard{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+.projects .projectcard .cards{
+    height: 200px;
+    width: 400px;
+    display: flex;
+    border-radius: 20px;
+    background-color: #ffffff;
+    flex-direction: column;
+    margin: 50px;
+    transition: 1s ease;
+    background-color: #30004f;
+    box-shadow: 0px 8px 16px 0px #0003a233;
+        align-items: center;
+}
+.cards img{
+    width: 50px;
+    height: 50px;
+    background-size: cover;
+    margin: 30px;
+    
+
+}
+.cards h3{
+    color: white;
+    
+}
+.cards:hover{
+    transform: scale(1.1);
+    filter: drop-shadow(1px 10px 15px  #24008f);
+}
+
+.skills{
+    height: auto;
+    width: 100%;
+    background-color: #140021;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+}
+.myskills{
+    height: 200px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    background-color: #30004f;
+    color: rgb(255, 255, 255);
+    margin: 20px;
+    filter: drop-shadow(0px 10px 15px  #24008f);
+}
+.myskills img{
+    height: 70px;
+    width: 70px;
+    margin-bottom: 10px;
+    filter: drop-shadow();
+}
+.myskills:hover{
+    background-color: #eaff00;
+    color: #000;
+}
+
+
+
+.resume{
+    height: auto;
+    width: 100%;
+    background-color: #140021;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.resume .education{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    
+}
+.resumecard{
+    height: 200px;
+    width: 400px;
+    background-color: #30004f;
+    margin: 60px;
+    border-radius: 20px;
+    filter: drop-shadow(1px 10px 15px  #0e0075);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+
+}
+.resumecard:hover{
+    background-color: #eaff00;
+    color: #000000;
+}
+.resumecard h3{
+    margin-top: 20px;
+}
+
+
+.about-me{
+    height: 500px;
+    background-color: rgb(107, 52, 52);
+    display: flex;
+    background-image: url(bgg1.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.image{
+    width: 50%;
+    height: 500px;
+    backdrop-filter: blur(50px);
+    
+}
+.description{
+    width: 50%;
+    height: 500px;
+    color: #ffffff;
+    background-color: #140021;
+}
+
+.contact{
+    width: 100%;
+    height: auto;
+    display: flex;
+    background-color: #140021;
+    padding-top: 50px;
+    padding-bottom: 50px;
+
+}
+.contact h2,p{
+    color: white;
+    margin-bottom: 20px;
+
+}
+.contact p{
+    color: rgb(108, 108, 108);
+    margin-top: 20px;
+
+}
+.contact-me{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    margin-left: 70px;
+    
+
+}
+.contact-me input{
+    background-color: #140021;
+    border: solid 1px rgb(216, 216, 216);
+    margin-bottom: 20px;
+    width: 500px;
+    height: 25px;
+    padding-left: 20px;
+    border-radius: 5px;
+}
+#message{
+    width: 500px;
+    height: 100px;
+}
+#submit{
+    height: 50px;
+    width: 100px;
+    border: none;
+    background-color: #000000;
+    border-radius: 10px;
+    color: white;
+}
+#submit:hover{
+    color: rgb(0, 0, 0);
+    background-color: green;
+}
